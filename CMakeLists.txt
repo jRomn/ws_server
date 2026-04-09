@@ -5,7 +5,6 @@ idf_component_register(
         adc
         esp_http_server 
         log 
-        cjson 
         freertos 
         esp_event 
         esp_netif 
